@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Borel&family=Comfortaa:wght@300;400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1rem;
+  font-family: 'Comfortaa', sans-serif;
+  color: #283618;
+  background-color: #fefae0;
+}
+
+.app {
+  width: 70%;
+  min-height: 100vh;
+  margin: auto;
+  display: grid;
+  grid-template-rows: auto auto 1fr auto auto;
+}
+
+h1 {
+  font-family: 'Borel', cursive;
+  text-align: center;
+  background-color: #283618;
+  color: white;
+  font-size: 6rem;
+  padding: 4rem 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.header-icon {
+  font-size: 5rem;
+}
+
+.add-form {
+  background-color: #dda15e;
+  padding: 2rem 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.add-form h3 {
+  font-size: 2.4rem;
+  font-weight: 400;
+}
+
+.form-inputs {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.add-form select,
+.add-form input {
+  padding: 1rem 2rem;
+  font-size: 1.6rem;
+}
+
+.add-form input {
+  min-width: 250px;
+}
+
+.add-form button {
+  padding: 1rem 2.5rem;
+  font-size: 1.6rem;
+}
+
+button,
+select,
+input {
+  background-color: #fefae0;
+  font-family: inherit;
+  border: none;
+  border-radius: 3rem;
+  cursor: pointer;
+}
+
+button {
+  background-color: #283618;
+  color: #fefae0;
+  font-weight: bold;
+}
+
+.list {
+  background-image: url(img/paper-bg.jpg);
+  background-repeat: repeat-y;
+  background-size: 155%;
+  /* background-attachment: local; */
+  color: #fefae0;
+  padding: 2.3rem 0 0;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 3.2rem;
+  align-items: center;
+  overflow-y: scroll;
+}
+
+.list ul {
+  list-style: none;
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.list li {
+  color: #283618;
+  font-size: 3.2rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  width: 100%;
+  justify-content: center;
+}
+
+.list input[type='checkbox'] {
+  height: 2.5rem;
+  width: 2.5rem;
+  accent-color: #283618;
+  cursor: pointer;
+}
+
+.delete-btn {
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 50%;
+  background-color: #e63946;
+  color: white;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  line-height: 1;
+  margin-left: 1rem;
+}
+
+.delete-btn:hover {
+  background-color: #d62839;
+}
+
+.actions {
+  background-color: #606c38;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.actions select,
+.actions button {
+  padding: 1rem 2rem;
+  font-size: 1.4rem;
+}
+
+.stats {
+  background-color: #bc6c25;
+  color: white;
+  text-align: center;
+  padding: 2.5rem;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+/* tablet */
+@media (max-width: 768px) {
+  html {
+    font-size: 50%;
+  }
+  
+  .app {
+    width: 90%;
+  }
+  
+  .list ul {
+    width: 80%;
+  }
+}
+
+/* mobile */
+@media (max-width: 576px) {
+  html {
+    font-size: 45%;
+  }
+  
+  .form-inputs {
+    flex-direction: column;
+  }
+  
+  .add-form input {
+    min-width: 100%;
+  }
+  
+  .actions {
+    flex-direction: column;
+  }
+}
